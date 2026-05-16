@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css" />
+        <title>Document</title>
+    </head>
+    <body>
+        <section class="hero">
+            <div class="container">
+                <header class="header">
+                    <div class="logo">
+                        <picture class="hero__image">
+                            <source media="(min-width: 1366px)" srcset="img/logo-big.png" />
+                            <img src="img/logo.png" alt="Клуб четырех коней" class="logo__img" />
+                        </picture>
+                    </div>
+                </header>
+            </div>
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <h1 class="title hero__title">
+                        Превратите уездный город
+                        <span class="hero__title-span">в столицу земного шара</span>
+                    </h1>
+
+                    <p class="hero__description">
+                        Оплатите взнос на телеграммы для организации Международного васюкинского турнира по шахматам
+                    </p>
+
+                    <div class="hero__actions">
+                        <a href="#" class="btn btn--primary">Поддержать шахматную мысль</a>
+                        <a href="#" class="btn btn--secondary">Подробнее о турнире</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero__ticker">
+                <div class="ticker__wrapper">
+                    <div class="ticker__line">
+                        <span>Дело помощи утопающим — дело рук самих утопающих!</span>
+                        <span>Шахматы двигают вперёд не только культуру, но и экономику!</span>
+                        <span>Лёд тронулся, господа присяжные заседатели!</span>
+                    </div>
+                    <div class="ticker__line" aria-hidden="true">
+                        <span>Дело помощи утопающим — дело рук самих утопающих!</span>
+                        <span>Шахматы двигают вперёд не только культуру, но и экономику!</span>
+                        <span>Лёд тронулся, господа присяжные заседатели!</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__decor">
+                <picture class="hero__image">
+                    <source media="(min-width: 1366px)" srcset="img/hero-1920.png" />
+                    <source media="(min-width: 768px)" srcset="img/hero.png" />
+                    <img src="img/hero-mob-r.png" alt="Вид на город Васюки" />
+                </picture>
+            </div>
+        </section>
+
+        <section class="content">
+            <div class="container content__container">
+                <div class="content__wrap">
+                    <div class="content__item">
+                        <h2 class="title content__item-title">Чтобы поддержать Международный васюкинский турнир</h2>
+                    </div>
+                    <div class="content__item">
+                        <img src="img/tour-mob.png" alt="Изображение турнира" />
+                    </div>
+                    <div class="content__item">
+                        <h2 class="title content__item-title">
+                            посетите лекцию на тему:
+                            <span class="red-text">«Плодотворная дебютная идея»</span>
+                        </h2>
+                    </div>
+                </div>
+
+                <div class="content__wrap-session">
+                    <div class="content__item side__item">
+                        <picture>
+                            <source media="(min-width: 992px)" srcset="img/idea.png" />
+                            <img src="img/idea-mob.png" alt="Изображение турнира" />
+                        </picture>
+                    </div>
+                    <div class="content__item top__item">
+                        <h2 class="title content__item-title">
+                            и Сеанс
+                            <span class="red-text">одновременной игры в шахматы на 160 досках</span>
+                            гроссмейстера О. Бендера
+                        </h2>
+                    </div>
+                    <div class="content__item bottom__item">
+                        <table class="info-table">
+                            <tbody>
+                                <tr>
+                                    <td class="info-table__label">Место проведения:</td>
+                                    <td class="info-table__value">Клуб «Картонажник»</td>
+                                </tr>
+                                <tr>
+                                    <td class="info-table__label">Дата и время мероприятия:</td>
+                                    <td class="info-table__value">22 июня 1927 г. в 18:00</td>
+                                </tr>
+                                <tr>
+                                    <td class="info-table__label">Стоимость входных билетов:</td>
+                                    <td class="info-table__value">20 коп.</td>
+                                </tr>
+                                <tr>
+                                    <td class="info-table__label">Плата за игру:</td>
+                                    <td class="info-table__value">50 коп.</td>
+                                </tr>
+                                <tr>
+                                    <td class="info-table__label">Взнос на телеграммы:</td>
+                                    <td class="info-table__value">
+                                        <span class="info-table__old-price">100 руб.</span>
+                                        21 руб. 16 коп.
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <span class="mihelson">По всем вопросам обращаться в администрацию к К. Михельсону</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="players">
+            <div class="container">
+                <div class="players__header">
+                    <h2 class="title big-title">Этапы преображения Васюков</h2>
+                    <p class="blue-text">Будущие источники обогащения васюкинцев</p>
+                </div>
+
+                <div id="stagesSlider" data-grid-desktop="true">
+                    <img src="/img/airplane-mob.png" alt="airplane" class="airplane-mob" />
+                    <div class="slider-viewport">
+                        <div class="slider-track" id="sliderTrack">
+                            <div class="player-group slider-item">
+                                <div class="player-card">
+                                    <span class="stage-num">1</span>
+                                    <p>Строительство железнодорожной магистрали Москва-Васюки</p>
+                                </div>
+                                <div class="player-card">
+                                    <span class="stage-num">2</span>
+                                    <p>Открытие фешенебельной гостиницы «Проходная пешка» и других небоскрёбов</p>
+                                </div>
+                            </div>
+
+                            <div class="player-group slider-item">
+                                <div class="player-card">
+                                    <span class="stage-num">3</span>
+                                    <p>
+                                        Поднятие сельского хозяйства в радиусе на тысячу километров: производство
+                                        овощей, фруктов, икры, шоколадных конфет
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="player-group slider-item">
+                                <div class="player-card">
+                                    <span class="stage-num">4</span>
+                                    <p>Строительство дворца для турнира</p>
+                                </div>
+                                <div class="player-card">
+                                    <span class="stage-num">5</span>
+                                    <p>Размещение гаражей для гостевого автотранспорта</p>
+                                </div>
+                            </div>
+
+                            <div class="player-group slider-item">
+                                <div class="player-card">
+                                    <span class="stage-num">6</span>
+                                    <p>
+                                        Постройка сверхмощной радиостанции для передачи всему миру сенсационных
+                                        результатов
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="player-group slider-item">
+                                <div class="player-card">
+                                    <span class="stage-num">7</span>
+                                    <p>
+                                        Создание аэропорта «Большие Васюки» с регулярным отправлением почтовых самолётов
+                                        и дирижаблей во все концы света, включая Лос-Анжелос и Мельбурн
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slider-controls">
+                        <button class="btn-prev" id="prevBtn">
+                            <svg width="12" height="20" viewBox="0 0 12 20" fill="none">
+                                <path
+                                    d="M10 2L2 10L10 18"
+                                    stroke="white"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <div class="slider-dots" id="dotsContainer"></div>
+                        <button class="btn-next" id="nextBtn">
+                            <svg width="12" height="20" viewBox="0 0 12 20" fill="none">
+                                <path
+                                    d="M2 2L10 10L2 18"
+                                    stroke="white"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="members">
+            <div class="container por">
+                <div class="members__header">
+                    <h2 class="title big-title">Участники турнира</h2>
+                </div>
+                <div id="membersSlider">
+                    <div class="slider-viewport">
+                        <div class="member-track" id="memberTrack">
+                            <div class="member-card">
+                                <img src="img/figure-mob.png" alt="Хозе-Рауль Капабланка" />
+                                <h3>Хозе-Рауль Капабланка</h3>
+                                <p>Чемпион мира по шахматам</p>
+                                <a href="#" class="btn--outline">Подробнее</a>
+                            </div>
+                            <div class="member-card">
+                                <img src="img/figure-mob.png" alt="Хозе-Рауль Капабланка" />
+                                <h3>Эммануил Ласкер</h3>
+                                <p>Чемпион мира по шахматам</p>
+                                <a href="#" class="btn--outline">Подробнее</a>
+                            </div>
+                            <div class="member-card">
+                                <img src="img/figure-mob.png" alt="Хозе-Рауль Капабланка" />
+                                <h3>Александр Алехин</h3>
+                                <p>Чемпион мира по шахматам</p>
+                                <a href="#" class="btn--outline">Подробнее</a>
+                            </div>
+                            <div class="member-card">
+                                <img src="img/figure-mob.png" alt="Хозе-Рауль Капабланка" />
+                                <h3>Арон Нимцович</h3>
+                                <p>Чемпион мира по шахматам</p>
+                                <a href="#" class="btn--outline">Подробнее</a>
+                            </div>
+                            <div class="member-card">
+                                <img src="img/figure-mob.png" alt="Хозе-Рауль Капабланка" />
+                                <h3>Рихард Рети</h3>
+                                <p>Чемпион мира по шахматам</p>
+                                <a href="#" class="btn--outline">Подробнее</a>
+                            </div>
+                            <div class="member-card">
+                                <img src="img/figure-mob.png" alt="Хозе-Рауль Капабланка" />
+                                <h3>Остап Бендер</h3>
+                                <p>Чемпион мира по шахматам</p>
+                                <a href="#" class="btn--outline">Подробнее</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Управление -->
+                    <div class="members__controls">
+                        <button class="btn-prev">
+                            <svg width="12" height="20" viewBox="0 0 12 20" fill="none">
+                                <path
+                                    d="M10 2L2 10L10 18"
+                                    stroke="white"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <div class="slider-counter"></div>
+                        <button class="btn-next">
+                            <svg width="12" height="20" viewBox="0 0 12 20" fill="none">
+                                <path
+                                    d="M2 2L10 10L2 18"
+                                    stroke="white"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="hero__ticker">
+            <div class="ticker__wrapper">
+                <div class="ticker__line">
+                    <span>Дело помощи утопающим — дело рук самих утопающих!</span>
+                    <span>Шахматы двигают вперёд не только культуру, но и экономику!</span>
+                    <span>Лёд тронулся, господа присяжные заседатели!</span>
+                </div>
+                <div class="ticker__line" aria-hidden="true">
+                    <span>Дело помощи утопающим — дело рук самих утопающих!</span>
+                    <span>Шахматы двигают вперёд не только культуру, но и экономику!</span>
+                    <span>Лёд тронулся, господа присяжные заседатели!</span>
+                </div>
+            </div>
+        </div>
+        <footer>
+            <div class="container">
+                <p class="footer__text">
+                    Все персонажи, события и цитаты являются вымышленными и не принадлежат создателям сайта.
+                    С подробностями можно познакомиться в главе XXXIV романа Ильи Ильфа и Евгения Петрова «Двенадцать
+                    стульев».
+                </p>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
